@@ -20,7 +20,7 @@
 | Project | What it shows | Open |
 | --- | --- | --- |
 | **product-search-java** | Search a product by ID using `ArrayList`, `Scanner`, a loop and the `==` operator | [View project](https://github.com/Sundar-16102003/product-search-java) |
-| **Practice** | Core Java practice: OOP, collections, sorting, strings, streams and small console projects | [View practice](https://github.com/Sundar-16102003/Practice) |
+| **Practice — 47 Java programs** | Core Java practice: OOP, collections, sorting, strings, streams and small console projects | [View practice](https://github.com/Sundar-16102003/Practice) |
 | **Resume** | My updated Java fresher resume | [View resume](https://github.com/Sundar-16102003/Resume) |
 
 <details>
