@@ -19,6 +19,7 @@
 
 | Project | What it shows | Open |
 | --- | --- | --- |
+| **Login & Create Account Page** | Responsive two-panel Sign In / Create Account page built with HTML and CSS Flexbox | [View page code](https://github.com/Sundar-16102003/Practice/blob/main/sep.html) |
 | **product-search-java** | Search a product by ID using `ArrayList`, `Scanner`, a loop and the `==` operator | [View project](https://github.com/Sundar-16102003/product-search-java) |
 | **Practice — 47 Java programs** | Core Java practice: OOP, collections, sorting, strings, streams and small console projects | [View practice](https://github.com/Sundar-16102003/Practice) |
 | **Resume** | My updated Java fresher resume | [View resume](https://github.com/Sundar-16102003/Resume) |
